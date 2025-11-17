@@ -1,0 +1,9 @@
+frontend:
+  image: your_dockerhub/travel-frontend:1.0
+  replicas: 2
+backend:
+  image: your_dockerhub/travel-backend:1.0
+  replicas: 2
+ingress:
+  enabled: true
+  host: travel-booking.local
